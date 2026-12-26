@@ -1,0 +1,17 @@
+node_modules/
+build/
+dist/
+coverage/
+.DS_Store
+*.log
+.env*
+!.env.example
+
+# Local configuration and unused Firebase config
+firebase-applet-config.json
+
+# Old backup files
+*.backup
+
+# AI Studio local metadata
+.aistudio/
