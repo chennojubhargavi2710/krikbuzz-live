@@ -1,3 +1,4 @@
+
 import { defineConfig } from 'drizzle-kit';
 import * as dotenv from 'dotenv';
 
@@ -23,7 +24,7 @@ export default defineConfig({
     user,
     password,
     database: sqlDbName,
-    ssl: false,
+    ssl: true,
   },
   verbose: true,
 });
